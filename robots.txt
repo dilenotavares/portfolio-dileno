@@ -16,3 +16,4 @@ Crawl-delay: 5
 
 # Sitemap ajusta a URL para a localização real o sitemap
 Sitemap: https://portfolio-dileno.vercel.app/sitemap.xml
+Sitemap: https://portfolio-dileno.vercel.app/sitemap-v2.xml

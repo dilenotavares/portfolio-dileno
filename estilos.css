@@ -1,0 +1,202 @@
+/* ==========================================================================
+   Estilização dos Cards de Projetos com Imagens Reais
+   Arquivo: estilos.css
+   Responsivo para Mobile, Tablet e Desktop
+   ========================================================================== */
+
+/* Card de Projeto: layout estruturado e uniforme */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--glass-bg, rgba(255, 255, 255, 0.05));
+    border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.1));
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-color, #7928ca);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Container de Imagem do Card */
+.project-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #12131a;
+    border-bottom: 1px solid var(--glass-border, rgba(255, 255, 255, 0.1));
+}
+
+/* Imagens reais: preenchimento sem distorção (object-fit: cover) */
+.project-image img {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Efeito de zoom suave na imagem ao passar o mouse */
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+/* Placeholder como fallback posicionado em camada inferior */
+.placeholder-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.placeholder-img i {
+    font-size: 3.5rem;
+    color: rgba(255, 255, 255, 0.25);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.project-card:hover .placeholder-img i {
+    color: var(--primary-color, #00f260);
+    transform: scale(1.1);
+}
+
+/* Conteúdo interno do card */
+.project-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 24px;
+}
+
+.project-content h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.project-content p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* Tags de tecnologias */
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tech-tags span {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    color: var(--primary-color, #00f260);
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Botão de Ação do Projeto */
+.btn-project {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: auto;
+    transition: color 0.3s ease;
+}
+
+.btn-project i {
+    transition: transform 0.3s ease;
+}
+
+.btn-project:hover {
+    color: var(--primary-color, #00f260);
+}
+
+.btn-project:hover i {
+    transform: translateX(4px);
+}
+
+/* ==========================================================================
+   Responsividade: Tablet (max-width: 1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+}
+
+/* ==========================================================================
+   Responsividade: Mobile Intermediário (max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+}
+
+/* ==========================================================================
+   Responsividade: Mobile Pequeno (max-width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        margin: 0;
+        border-radius: 12px;
+    }
+
+    .project-image {
+        height: 190px;
+    }
+
+    .project-content {
+        padding: 18px 16px;
+    }
+
+    .project-content h3 {
+        font-size: 1.25rem;
+    }
+
+    .project-content p {
+        font-size: 0.9rem;
+    }
+}
