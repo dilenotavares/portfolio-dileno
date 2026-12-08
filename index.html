@@ -4,10 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="favicon.icon" href="./assets/images/favicon.icon">
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.icon">
     <title>Dileno Tavares | Full Stack Web Developer</title>
-    <meta name="google-site-verification" content="8hqthaI6HeM3cfIWGoji1W5tpUiodKNSKU7WdMoekm0" />
+    <meta name="google-site-verification" content="8hqthaI6HeM3cfIWGoji1W5tpUiodKNSKU7WdMoekm0">
     <meta name="description" content="Portfólio de Dileno Nunes Tavares, Full Stack Web Developer e Software Engineer.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="canonical" href="https://portfolio-dileno.vercel.app/">
 
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +20,6 @@
 
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <!-- CSS -->
@@ -28,43 +29,50 @@
 <body>
 
     <!-- Navegação -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegação principal">
         <div class="container">
-            <a href="#" class="logo">DNT<span class="dot">.</span></a>
-            <ul class="nav-links">
-                <li><a href="./index.html">Início</a></li>
+            <a href="./index.html" class="logo">DNT<span class="dot">.</span></a>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="./index.html" aria-current="page">Início</a></li>
                 <li><a href="./sobre.html">Sobre</a></li>
                 <li><a href="./skills.html">Skills</a></li>
                 <li><a href="./servicos.html">Serviços</a></li>
                 <li><a href="./projetos.html">Projetos</a></li>
                 <li><a href="mailto:dileno.tavares@gmail.com" class="btn-contact">Contato</a></li>
             </ul>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+            <button type="button" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <header class="hero" id="home">
         <div class="container hero-content">
             <div class="text-content">
                 <span class="greeting">Olá, eu sou</span>
                 <h1 class="name">Dileno Nunes Tavares</h1>
-                <h2 class="title">Full Stack Web Developer <br>& Software Engineer</h2>
+                <h2 class="title">Full Stack Web Developer <br>&amp; Software Engineer</h2>
                 <p class="tagline">“Do front ao back-end, construindo soluções digitais completas.”</p>
+                
+                <div class="credentials-badges">
+                    <span class="badge">🎓 Pós-graduado em Engenharia de Software (Focus • 2025)</span>
+                    <span class="badge">💻 Graduado em ADS (UNAMA • 2022)</span>
+                </div>
+
                 <div class="hero-btns">
                     <a href="./projetos.html" class="btn btn-primary">Ver Projetos</a>
                     <a href="https://wa.me/+5591985605052" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i
-                            class="fab fa-whatsapp"></i> Fale Comigo</a>
+                            class="fab fa-whatsapp" aria-hidden="true"></i> Fale Comigo</a>
                 </div>
             </div>
             <div class="visual-content">
                 <div class="hero-image-container">
-                    <img src="assets/images/profile.jpg" alt="Dileno Nunes Tavares" class="hero-img">
-                    <div class="hero-glow"></div>
+                    <img src="assets/images/perfil.jpg" alt="Dileno Nunes Tavares" class="hero-img" fetchpriority="high" decoding="async">
+                    <div class="hero-glow" aria-hidden="true"></div>
                 </div>
             </div>
         </div>
@@ -77,19 +85,19 @@
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <a href="mailto:dileno_tavares@hotmail.com">dileno_tavares@hotmail.com</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <a href="https://www.linkedin.com/in/dileno-n-tavares-32336ba7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-github"></i>
+                        <i class="fab fa-github" aria-hidden="true"></i>
                         <a href="https://github.com/dilenotavares" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
                         <a href="https://www.facebook.com/dileno.tavares" target="_blank" rel="noopener noreferrer">Facebook</a>
                     </div>
                 </div>
@@ -99,6 +107,7 @@
             </footer>
         </div>
     </section>
+    </main>
 
     <script src="script.js"></script>
 </body>

@@ -1,0 +1,3 @@
+#!/bin/sh
+node scripts/update-seo.mjs
+git add sitemap-v2.xml sitemap.xml robots.txt

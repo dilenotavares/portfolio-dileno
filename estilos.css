@@ -81,6 +81,7 @@
     padding: 24px;
 }
 
+.project-content h2,
 .project-content h3 {
     font-size: 1.4rem;
     font-weight: 700;
@@ -192,6 +193,7 @@
         padding: 18px 16px;
     }
 
+    .project-content h2,
     .project-content h3 {
         font-size: 1.25rem;
     }

@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="favicon.icon" href="./assets/images/favicon.icon">
-    <title>Dileno Tavares | Full Stack Web Developer</title>
-    <meta name="description" content="Portfólio de Dileno Nunes Tavares, Full Stack Web Developer e Software Engineer.">
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.icon">
+    <title>Serviços | Dileno Tavares - Web, Mobile e Sistemas</title>
+    <meta name="description" content="Serviços de desenvolvimento web, aplicativos mobile e sistemas personalizados oferecidos por Dileno Nunes Tavares.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="canonical" href="https://portfolio-dileno.vercel.app/servicos.html">
 
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +19,6 @@
 
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <!-- CSS -->
@@ -27,55 +28,56 @@
 <body>
 
     <!-- Navegação -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegação principal">
         <div class="container">
-            <a href="#" class="logo">DNT<span class="dot">.</span></a>
-            <ul class="nav-links">
+            <a href="./index.html" class="logo">DNT<span class="dot">.</span></a>
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="./index.html">Início</a></li>
                 <li><a href="./sobre.html">Sobre</a></li>
                 <li><a href="./skills.html">Skills</a></li>
-                <li><a href="./servicos.html">Serviços</a></li>
+                <li><a href="./servicos.html" aria-current="page">Serviços</a></li>
                 <li><a href="./projetos.html">Projetos</a></li>
                 <li><a href="mailto:dileno.tavares@gmail.com" class="btn-contact">Contato</a></li>
             </ul>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+            <button type="button" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
         </div>
     </nav>
 
+    <main>
     <!-- Seção de Serviços -->
     <section class="section services" id="services">
         <div class="container">
-            <h2 class="section-title">Serviços</h2>
+            <h1 class="section-title">Serviços</h1>
             <div class="services-grid">
                 <!-- Desenvolvimento Web -->
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-desktop"></i>
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fas fa-desktop" aria-hidden="true"></i>
                     </div>
-                    <h3>Desenvolvimento Web</h3>
+                    <h2>Desenvolvimento Web</h2>
                     <p>Criação de sites institucionais, landing pages e e-commerces (Lojas Virtuais) com design moderno e responsivo.</p>
                 </div>
 
                 <!-- Desenvolvimento Mobile -->
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-mobile-alt"></i>
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fas fa-mobile-alt" aria-hidden="true"></i>
                     </div>
-                    <h3>Desenvolvimento Mobile</h3>
+                    <h2>Desenvolvimento Mobile</h2>
                     <p>Aplicativos nativos e híbridos para Android e iOS utilizando as melhores tecnologias do mercado.
                     </p>
                 </div>
 
                 <!-- Desenvolvimento de Sistemas -->
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cogs"></i>
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fas fa-cogs" aria-hidden="true"></i>
                     </div>
-                    <h3>Desenvolvimento de Sistemas</h3>
+                    <h2>Desenvolvimento de Sistemas</h2>
                     <p>Sistemas web complexos, APIs, integrações e soluções personalizadas para automação de processos.
                     </p>
                 </div>
@@ -90,19 +92,19 @@
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <a href="mailto:dileno_tavares@hotmail.com">dileno_tavares@hotmail.com</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <a href="https://www.linkedin.com/in/dileno-n-tavares-32336ba7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-github"></i>
+                        <i class="fab fa-github" aria-hidden="true"></i>
                         <a href="https://github.com/dilenotavares" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
                         <a href="https://www.facebook.com/dileno.tavares" target="_blank" rel="noopener noreferrer">Facebook</a>
                     </div>
                 </div>
@@ -112,6 +114,7 @@
             </footer>
         </div>
     </section>
+    </main>
 
     <script src="script.js"></script>
 </body>

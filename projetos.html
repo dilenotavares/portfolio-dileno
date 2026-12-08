@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="favicon.icon" href="./assets/images/favicon.icon">
-    <title>Dileno Tavares | Full Stack Web Developer</title>
-    <meta name="description" content="Portfólio de Dileno Nunes Tavares, Full Stack Web Developer e Software Engineer.">
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.icon">
+    <title>Projetos | Dileno Tavares - Portfólio em Destaque</title>
+    <meta name="description" content="Projetos desenvolvidos por Dileno Nunes Tavares: sistemas web, e-commerces, landing pages e plataformas completas.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="canonical" href="https://portfolio-dileno.vercel.app/projetos.html">
 
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +19,6 @@
 
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <!-- CSS -->
@@ -28,42 +29,45 @@
 <body>
 
     <!-- Navegação -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegação principal">
         <div class="container">
-            <a href="#" class="logo">DNT<span class="dot">.</span></a>
-            <ul class="nav-links">
+            <a href="./index.html" class="logo">DNT<span class="dot">.</span></a>
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="./index.html">Início</a></li>
                 <li><a href="./sobre.html">Sobre</a></li>
                 <li><a href="./skills.html">Skills</a></li>
                 <li><a href="./servicos.html">Serviços</a></li>
-                <li><a href="./projetos.html">Projetos</a></li>
+                <li><a href="./projetos.html" aria-current="page">Projetos</a></li>
                 <li><a href="mailto:dileno.tavares@gmail.com" class="btn-contact">Contato</a></li>
             </ul>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+            <button type="button" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
         </div>
     </nav>
 
+    <main>
     <!-- Projects Section/Seção de Projetos -->
     <section class="section projects" id="projects">
         <div class="container">
-            <h2 class="section-title">Projetos em Destaque</h2>
+            <h1 class="section-title">Projetos em Destaque</h1>
             <div class="projects-grid">
 
                 <!-- Projeto 1: Barbearia -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img_card-01-Barber.webp" alt="Barbearia Retrô">
+                        <a href="https://dnt-barbearia.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project" aria-label="Abrir projeto Agendamento Barbearia em nova aba">
+                            <img src="./assets/images/img_card-01-Barber.webp" alt="Barbearia Retrô" decoding="async">
+                        </a>
 
                         <div class="placeholder-img project-placeholder">
                             <i class="fas fa-cut"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Agendamento Barbearia</h3>
+                        <h2>Agendamento Barbearia</h2>
                         <p>Sistema completo para agendamento dos serviços de barbearia.</p>
                         <div class="tech-tags">
                             <span>Vite</span>
@@ -71,63 +75,65 @@
                             <span>Tailwind</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://dnt-barbearia.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                    </div>    
                 </article>
 
                 <!-- Projeto 2: Hamburgueria -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-02.webp" alt="Hamburgueria - Plataforma de Pedidos" loading="lazy">
+                        <a href="https://dnt-burger.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-02.webp" alt="Hamburgueria - Plataforma de Pedidos" loading="lazy">
+                        </a>
 
                         <div class="placeholder-img project-placeholder">
                            <i class="fas fa-hamburger"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Hamburgueria</h3>
+                        <h2>Hamburgueria</h2>
                         <p>Plataforma de pedidos com sistema de login e checkout integrado.</p>
                         <div class="tech-tags">
                             <span>TypeScript</span>
                             <span>HTML/CSS</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://dnt-burger.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
 
                 <!-- Projeto 3: Ótica -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-03.webp" alt="Ótica DNT" loading="lazy">
-
+                        <a href="https://otica-dnt.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-03.webp" alt="Ótica DNT" loading="lazy">
+                        </a>
                         <div class="placeholder-img project-placeholder">
                             <i class="fas fa-glasses"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Ótica DNT</h3>
+                        <h2>Ótica DNT</h2>
                         <p>Integração com Google Maps e envio de receitas médicas para orçamento.</p>
                         <div class="tech-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://otica-dnt.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
 
                 <!-- Projeto 4: Pet Shop -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-04.webp" alt="Pet Shop Landing Page" loading="lazy">
+                        <a href="https://landing-page-para-pet-shop.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-04.webp" alt="Pet Shop Landing Page" loading="lazy">
+                        </a>
 
                         <div class="placeholder-img pet-shop-gradient">
                             <i class="fas fa-paw"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Pet Shop Landing Page</h3>
+                        <h2>Pet Shop Landing Page</h2>
                         <p>Landing page focada em conversão com pedidos via WhatsApp.</p>
                         <div class="tech-tags">
                             <span>TypeScript</span>
@@ -135,101 +141,105 @@
                             <span>CSS</span>
                             
                         </div>
-                        <a href="https://landing-page-para-pet-shop.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
 
                 <!-- Projeto 5: Advocacia -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-05.webp" alt="Advocacia" loading="lazy">
-
+                        <a href="https://dnt-advocacia.netlify.app" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-05.webp" alt="Advocacia" loading="lazy">
+                        </a>
                         <div class="placeholder-img advocacia-gradient">
                             <i class="fas fa-balance-scale"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Advocacia</h3>
+                        <h2>Advocacia</h2>
                         <p>Site institucional para escritório de advocacia com apresentação de serviços.</p>
                         <div class="tech-tags">
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>TypeScript</span>
                         </div>
-                        <a href="https://dnt-advocacia.netlify.app" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
+
                 <!-- Projeto 6: DNT Contabilidade -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-06.webp" alt="DNT Contabilidade" loading="lazy">
-
+                        <a href="https://dnt-contabilidade.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-06.webp" alt="DNT Contabilidade" loading="lazy">
+                        </a>
                         <div class="placeholder-img project-placeholder">
                             <i class="fa-solid fa-calculator"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>DNT Contabilidade</h3>
+                        <h2>DNT Contabilidade</h2>
                         <p>Site institucional para contadores ou escritório de contabilidade.</p>
                         <div class="tech-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://dnt-contabilidade.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
+
                 <!-- Projeto 7: DNT Academia -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-07.webp" alt="DNT Academia" loading="lazy">
-
+                        <a href="https://dnt-academia.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-07.webp" alt="DNT Academia" loading="lazy">
+                        </a>
                         <div class="placeholder-img project-placeholder">
                             <i class="fa-solid fa-dumbbell"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>DNT Academia</h3>
+                        <h2>DNT Academia</h2>
                         <p>Site institucional para academia ou estúdio de treinamento.</p>
                         <div class="tech-tags">
                             <span>Next.js</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://dnt-academia.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
+
                 <!-- Projeto 8: DNT Loja Virtual -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-08.webp" alt="DNT Loja Virtual" loading="lazy">
-
+                        <a href="https://dnt-loja-virtual.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-08.webp" alt="DNT Loja Virtual" loading="lazy">
+                        </a>
                         <div class="placeholder-img project-placeholder">
                             <i class="fa-solid fa-store"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>DNT Loja Virtual</h3>
+                        <h2>DNT Loja Virtual</h2>
                         <p>Site de e-commerce para venda de produtos eletrônicos.</p>
                         <div class="tech-tags">
                             <span>Next.js</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
-                        <a href="https://dnt-loja-virtual.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                    </div>    
                 </article>
+
                 <!-- Projeto 9: DNT Conecta -->
                 <article class="project-card">
                     <div class="project-image">
-                        <img src="./assets/images/img-card-09.webp" alt="DNT Conecta" loading="lazy">
-
+                        <a href="https://dntconecta.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project">
+                            <img src="./assets/images/img-card-09.webp" alt="DNT Conecta" loading="lazy">
+                        </a>
                         <div class="placeholder-img project-placeholder">
                             <i class="fa-solid fa-user-tie"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>DNT Conecta</h3>
+                        <h2>DNT Conecta</h2>
                         <p>Plataforma Para Profissionais Autônomos.</p>
                         <div class="tech-tags">
                             <span>TypeScript</span>
@@ -238,10 +248,8 @@
                             <span>Tailwind CSS</span>
                             <span>Motion</span>
                         </div>
-                        <a href="https://dntconecta.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project">Acessar Projeto <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-
+                    </div>    
+                </article>        
             </div>
         </div>
     </section>
@@ -253,19 +261,19 @@
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <a href="mailto:dileno_tavares@hotmail.com">dileno_tavares@hotmail.com</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <a href="https://www.linkedin.com/in/dileno-n-tavares-32336ba7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-github"></i>
+                        <i class="fab fa-github" aria-hidden="true"></i>
                         <a href="https://github.com/dilenotavares" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
                         <a href="https://www.facebook.com/dileno.tavares" target="_blank" rel="noopener noreferrer">Facebook</a>
                     </div>
                 </div>
@@ -275,6 +283,7 @@
             </footer>
         </div>
     </section>
+    </main>
 
     <script src="script.js"></script>
 </body>

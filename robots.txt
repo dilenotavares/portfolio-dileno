@@ -1,19 +1,18 @@
-# robots.txt para meu portfólio
-# Permite rastreamento geral, bloqueia áreas administrativas e arquivos sensíveis
+# robots.txt - Portfolio Dileno Tavares
+# Ultima sincronizacao automatica: 2026-12-08T16:13:45Z
 User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /assets/images/
 Disallow: /admin/
 Disallow: /wp-admin/
 Disallow: /private/
 Disallow: /config/
 Disallow: /cgi-bin/
 Disallow: /tmp/
+Disallow: /scripts/
 Disallow: /*.log$
 Disallow: /*.env$
-Allow: /assets/
-Allow: /assets/images/
-Allow: /blog/  # se quiser indexar o blog
-Crawl-delay: 5
 
-# Sitemap ajusta a URL para a localização real o sitemap
-Sitemap: https://portfolio-dileno.vercel.app/sitemap.xml
 Sitemap: https://portfolio-dileno.vercel.app/sitemap-v2.xml
+Sitemap: https://portfolio-dileno.vercel.app/sitemap.xml

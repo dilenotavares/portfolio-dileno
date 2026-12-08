@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="favicon.icon" href="./assets/images/favicon.icon">
-    <title>Dileno Tavares | Full Stack Web Developer</title>
-    <meta name="description" content="Portfólio de Dileno Nunes Tavares, Full Stack Web Developer e Software Engineer.">
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.icon">
+    <title>Skills | Dileno Tavares - Tecnologias e Ferramentas</title>
+    <meta name="description" content="Tecnologias, linguagens, frameworks, bancos de dados e metodologias dominadas por Dileno Nunes Tavares.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="canonical" href="https://portfolio-dileno.vercel.app/skills.html">
 
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +19,6 @@
 
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <!-- CSS -->
@@ -27,32 +28,33 @@
 <body>
 
     <!-- Navegação -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegação principal">
         <div class="container">
-            <a href="#" class="logo">DNT<span class="dot">.</span></a>
-            <ul class="nav-links">
+            <a href="./index.html" class="logo">DNT<span class="dot">.</span></a>
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="./index.html">Início</a></li>
                 <li><a href="./sobre.html">Sobre</a></li>
-                <li><a href="./skills.html">Skills</a></li>
+                <li><a href="./skills.html" aria-current="page">Skills</a></li>
                 <li><a href="./servicos.html">Serviços</a></li>
                 <li><a href="./projetos.html">Projetos</a></li>
                 <li><a href="mailto:dileno.tavares@gmail.com" class="btn-contact">Contato</a></li>
             </ul>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+            <button type="button" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
         </div>
     </nav>
 
+    <main>
     <!-- Skills Section/Seção de Habilidades -->
     <section class="section skills" id="skills">
         <div class="container">
-            <h2 class="section-title">Tecnologias</h2>
+            <h1 class="section-title">Tecnologias</h1>
 
             <div class="skill-category">
-                <h3>Front-end</h3>
+                <h2>Front-end</h2>
                 <div class="skill-grid">
                     <div class="skill-card"><i class="fab fa-html5"></i> <span>HTML5</span></div>
                     <div class="skill-card"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
@@ -69,7 +71,7 @@
             </div>
 
             <div class="skill-category">
-                <h3>Back-end</h3>
+                <h2>Back-end</h2>
                 <div class="skill-grid">
                     <div class="skill-card"><i class="fab fa-php"></i> <span>PHP</span></div>
                     <div class="skill-card"><i class="fab fa-node-js"></i> <span>Node.js</span></div>
@@ -80,7 +82,7 @@
             </div>
 
             <div class="skill-category">
-                <h3>Desenvolvimento Mobile</h3>
+                <h2>Desenvolvimento Mobile</h2>
                 <div class="skill-grid">
                     <div class="skill-card"><i class="fab fa-android"></i> <span>Android</span></div>
                     <div class="skill-card"><i class="fab fa-apple"></i> <span>iOS</span></div>
@@ -91,7 +93,7 @@
             </div>
 
             <div class="skill-category">
-                <h3>Banco de Dados</h3>
+                <h2>Banco de Dados</h2>
                 <div class="skill-grid">
                     <div class="skill-card"><i class="devicon-postgresql-plain"></i> <span>PostgreSQL</span></div>
                     <div class="skill-card"><i class="devicon-mysql-plain"></i> <span>MySQL</span></div>
@@ -103,7 +105,7 @@
             </div>
 
             <div class="skill-category">
-                <h3>Metodologias & Ferramentas</h3>
+                <h2>Metodologias &amp; Ferramentas</h2>
                 <div class="skill-grid">
                     <div class="skill-card"><i class="fas fa-project-diagram"></i> <span>MVC</span></div>
                     <div class="skill-card"><i class="fas fa-users-cog"></i> <span>Scrum</span></div>
@@ -123,19 +125,19 @@
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <a href="mailto:dileno_tavares@hotmail.com">dileno_tavares@hotmail.com</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <a href="https://www.linkedin.com/in/dileno-n-tavares-32336ba7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-github"></i>
+                        <i class="fab fa-github" aria-hidden="true"></i>
                         <a href="https://github.com/dilenotavares" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
                         <a href="https://www.facebook.com/dileno.tavares" target="_blank" rel="noopener noreferrer">Facebook</a>
                     </div>
                 </div>
@@ -145,6 +147,7 @@
             </footer>
         </div>
     </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
