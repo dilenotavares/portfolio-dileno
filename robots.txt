@@ -1,5 +1,5 @@
 # robots.txt - Portfolio Dileno Tavares
-# Ultima sincronizacao automatica: 2026-12-08T16:19:43Z
+# Ultima sincronizacao automatica: 2026-12-09T22:23:58Z
 User-agent: *
 Allow: /
 Allow: /assets/
